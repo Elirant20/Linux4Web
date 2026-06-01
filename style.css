@@ -1,0 +1,25 @@
+.copyright {
+    color: grey;
+}
+.lnxdist {
+    padding: 130px;
+    transition: 0.3s;
+    border: 2px solid rgb(168, 85, 247);
+    border-radius: 35px;
+    background: black;
+    font-size: 50px;
+    margin: 10px;
+    
+
+}
+.lnxdist:hover {
+    transform: translateY(-3px) scale(2px);
+    border-radius: 60px;
+}
+h1 {
+    color: lightblue;
+    font-size: 60px
+}
+body {
+    background-color:blueviolet
+}
